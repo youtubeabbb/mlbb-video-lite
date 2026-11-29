@@ -1,0 +1,8 @@
+node_modules/
+out/
+.env
+
+# All media inputs are the owner's files or licensed content (game screenshots, voice-overs,
+# music, reference video, Botanica SFX packs) — never commit them. See public/README.md.
+public/*
+!public/README.md
